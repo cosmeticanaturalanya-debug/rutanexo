@@ -1,0 +1,16 @@
+RUTANEXO — SITIO WEB DEMOSTRATIVO
+
+CONTENIDO
+- index.html: página web responsive.
+- images/rutanexo-hero.webp: fotografía principal generada para RutaNexo, con una familia del altiplano boliviano, un minibús y paisaje andino.
+
+VISUALIZAR EN TU COMPUTADORA
+1. Descomprime RutaNexo_Web.zip.
+2. Mantén la carpeta images junto a index.html.
+3. Abre index.html con Chrome, Edge o Firefox.
+4. Para publicar, sube index.html y la carpeta images completa a la carpeta pública de tu hosting.
+
+IMPORTANTE
+Esta es una landing page comercial demostrativa. El buscador, los formularios, el acceso, los pagos, las reservas, el GPS y los tickets no están conectados a un backend real. Para operar se necesitarán backend, base de datos, autenticación, pasarela de pagos y servicios de mapas/GPS.
+
+Las imágenes de las demás secciones y las fuentes tipográficas utilizan recursos externos y requieren conexión a Internet.
